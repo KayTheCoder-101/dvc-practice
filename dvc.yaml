@@ -1,6 +1,6 @@
 stages:
   process:
-    cmd: python process_data.py
+    cmd: python3 process_data.py
     deps:
     - data/sample.csv
     - process_data.py

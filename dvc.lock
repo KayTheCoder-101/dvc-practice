@@ -1,0 +1,18 @@
+schema: '2.0'
+stages:
+  process:
+    cmd: python3 process_data.py
+    deps:
+    - path: data/sample.csv
+      hash: md5
+      md5: d6b32b1df0b6ea28df3cff76a29b24a7
+      size: 39
+    - path: process_data.py
+      hash: md5
+      md5: f0feb689ff8a377deb4b2ec4a8ea4470
+      size: 224
+    outs:
+    - path: processed.csv
+      hash: md5
+      md5: db416ab5a08a8040000f84ed9b1e8278
+      size: 45
